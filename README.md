@@ -41,7 +41,7 @@ Copier le dossier `custom_components/myelectricaldata` dans le répertoire `conf
 
 La passerelle `www.myelectricaldata.fr` (V1) est remplacée par `www.v2.myelectricaldata.fr`. Les comptes et tokens V1 **ne sont pas repris** :
 
-1. Créer un compte sur [www.v2.myelectricaldata.fr](https://www.v2.myelectricaldata.fr) et redonner le consentement Enedis
+1. Si ce n'est pas déjà fait, créer un compte sur [www.v2.myelectricaldata.fr](https://www.v2.myelectricaldata.fr) et redonner le consentement Enedis (le PDL doit apparaître dans le tableau de bord V2)
 2. Mettre à jour l'intégration (HACS) puis redémarrer Home Assistant
 3. HA signale « Réauthentification requise » : saisir le `client_secret` V2
 
