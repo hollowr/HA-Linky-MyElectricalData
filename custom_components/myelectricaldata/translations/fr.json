@@ -3,15 +3,30 @@
     "step": {
       "user": {
         "title": "MyElectricalData — Linky",
+        "description": "Identifiants de votre compte sur www.v2.myelectricaldata.fr (page « Mon compte »). Le PDL est facultatif si un seul PDL est rattaché au compte.",
         "data": {
-          "pdl": "Numéro PDL (14 chiffres)",
-          "token": "Token d'accès MyElectricalData"
+          "token": "client_secret MyElectricalData V2",
+          "pdl": "Numéro PDL (14 chiffres, facultatif)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "MyElectricalData — nouveau client_secret",
+        "description": "Le client_secret du PDL {pdl} a été refusé. Les tokens de l'ancienne passerelle (V1) ne fonctionnent plus : saisissez le client_secret de votre compte www.v2.myelectricaldata.fr.",
+        "data": {
+          "token": "client_secret MyElectricalData V2"
         }
       }
     },
     "error": {
       "cannot_connect": "Impossible de contacter l'API",
-      "invalid_auth": "PDL ou token invalide"
+      "invalid_auth": "client_secret invalide",
+      "no_pdl": "Aucun PDL rattaché à ce compte — donnez le consentement Enedis sur www.v2.myelectricaldata.fr",
+      "multiple_pdl": "Plusieurs PDL sur ce compte : précisez lequel",
+      "pdl_not_found": "Ce PDL n'est pas rattaché à ce compte"
+    },
+    "abort": {
+      "already_configured": "Ce PDL est déjà configuré",
+      "reauth_successful": "client_secret mis à jour"
     }
   }
 }
